@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À la une – Ville de Trois-Rivières (réinterprétation pédagogique)</title>
+  <meta name="description" content="Projet d'étude non officiel : réintégration accessible et responsive du bandeau et de la rubrique « À la une » du site de la Ville de Trois-Rivières (Guadeloupe).">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#08a8d6">
+  <link rel="preload" href="fonts/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/photos/parentalite-800.webp" as="image" type="image/webp" fetchpriority="high"
+        imagesrcset="img/photos/parentalite-800.webp 800w, img/photos/parentalite-1600.webp 1600w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2308a8d6'/%3E%3Cpath d='M6 19c3-3 5 3 10 0s7 3 10 0' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#a-la-une">Aller aux actualités</a>
+
+  <p class="notice">Projet d'étude non officiel – réinterprétation pédagogique</p>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="header">
+    <div class="header__top">
+      <!-- Pas de logo : le nom de la ville en texte, dans un écusson CSS -->
+      <a class="emblem" href="#a-la-une">
+        <span class="emblem__name">Trois-Rivières</span>
+        <span class="emblem__sub">Guadeloupe</span>
+      </a>
+    </div>
+
+    <nav class="nav" aria-label="Menu principal">
+      <div class="wrap nav__inner">
+        <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="menu">
+          <span class="burger" aria-hidden="true"></span> Menu
+        </button>
+        <ul class="nav__list" id="menu">
+          <li><a href="https://villetroisrivieres.fr/" aria-current="page">Accueil</a></li>
+          <li><a href="https://villetroisrivieres.fr/">La ville</a></li>
+          <li><a href="https://villetroisrivieres.fr/">Vie pratique</a></li>
+          <li><a href="https://villetroisrivieres.fr/">Cadre de vie</a></li>
+          <li><a href="https://villetroisrivieres.fr/">Culture &amp; Patrimoine</a></li>
+          <li><a href="https://villetroisrivieres.fr/">Publications</a></li>
+        </ul>
+        <a class="nav__search" href="https://villetroisrivieres.fr/?s=">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+          <span class="visually-hidden">Rechercher sur le site</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="visually-hidden">Actualités de la Ville de Trois-Rivières</h1>
+
+    <!-- ============ BANDEAU / CARROUSEL ============ -->
+    <section class="slider" aria-roledescription="carrousel" aria-label="Actualités en vedette">
+      <div class="slider__track" tabindex="-1">
+        <article class="slide" aria-roledescription="diapositive" aria-label="1 sur 3">
+          <img class="slide__img" src="img/photos/parentalite-800.webp"
+               srcset="img/photos/parentalite-800.webp 800w, img/photos/parentalite-1600.webp 1600w"
+               sizes="100vw" width="1600" height="600" alt="" fetchpriority="high">
+          <div class="slide__content">
+            <p class="pill">Famille &amp; jeunesse</p>
+            <h2 class="slide__title"><a href="https://villetroisrivieres.fr/%e2%9c%85-%f0%9d%90%92%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%9a%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9e-%f0%9d%90%9d%f0%9d%90%9e-%f0%9d%90%a5%f0%9d%90%9a-%f0%9d%90%8f%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%9e/">Semaine de la Parentalité : un premier temps fort sous le signe de l'écoute et du partage</a></h2>
+            <p class="slide__excerpt">Lancement de la semaine autour d'un « Ti Kozé » réunissant associations, professionnels de santé et services publics engagés auprès des familles.</p>
+            <p class="slide__meta"><time datetime="2026-11-23">23 novembre 2026</time></p>
+          </div>
+        </article>
+
+        <article class="slide" aria-roledescription="diapositive" aria-label="2 sur 3">
+          <img class="slide__img" src="img/photos/carte-800.webp"
+               srcset="img/photos/carte-800.webp 800w, img/photos/carte-1600.webp 1600w"
+               sizes="100vw" width="1600" height="600" alt="" loading="lazy">
+          <div class="slide__content">
+            <p class="pill">Culture &amp; mémoire</p>
+            <h2 class="slide__title"><a href="https://villetroisrivieres.fr/%f0%9d%9f%91-%f0%9d%90%91%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%a2%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%9a-%f0%9d%90%a5%f0%9d%90%9a-%f0%9d%90%9c%f0%9d%90%9a/">« 3 Rivières à la carte » : une nouvelle façon de découvrir la commune</a></h2>
+            <p class="slide__excerpt">Présentation à la Pointe de Grand'Anse de la nouvelle version de l'application de découverte de Trois-Rivières.</p>
+            <p class="slide__meta"><time datetime="2026-09-18">18 septembre 2026</time></p>
+          </div>
+        </article>
+
+        <article class="slide" aria-roledescription="diapositive" aria-label="3 sur 3">
+          <img class="slide__img" src="img/photos/souvenir-800.webp"
+               srcset="img/photos/souvenir-800.webp 800w, img/photos/souvenir-1600.webp 1600w"
+               sizes="100vw" width="1600" height="600" alt="" loading="lazy">
+          <div class="slide__content">
+            <p class="pill">Culture &amp; mémoire</p>
+            <h2 class="slide__title"><a href="https://villetroisrivieres.fr/%f0%9d%90%92%f0%9d%90%9e-%f0%9d%90%ac%f0%9d%90%a8%f0%9d%90%ae%f0%9d%90%af%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%a2%f0%9d%90%ab-%f0%9d%90%a9%f0%9d%90%a8%f0%9d%90%ae%f0%9d%90%ab-%f0%9d%90%a7%f0%9d%90%9e/">Se souvenir pour ne jamais oublier</a></h2>
+            <p class="slide__excerpt">Commémoration de l'Armistice du 11 novembre 1918 en présence du Maire et de l'équipe municipale.</p>
+            <p class="slide__meta"><time datetime="2026-11-12">12 novembre 2026</time></p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Contrôles ajoutés par JS ; sans JS on fait défiler au doigt / à la molette -->
+      <div class="slider__controls" hidden>
+        <button type="button" class="slider__btn" data-dir="-1"><span aria-hidden="true">‹</span><span class="visually-hidden">Actualité précédente</span></button>
+        <p class="slider__count" aria-live="polite"><span class="slider__current">1</span> / 3</p>
+        <button type="button" class="slider__btn" data-dir="1"><span aria-hidden="true">›</span><span class="visually-hidden">Actualité suivante</span></button>
+      </div>
+    </section>
+
+
+    <!-- ============ PRENDRE RENDEZ-VOUS (CNI / PASSEPORT) ============ -->
+    <section class="rdv" aria-labelledby="rdv-titre">
+      <div class="wrap rdv__inner">
+        <svg class="rdv__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="10" width="36" height="32" rx="4"/><path d="M6 18h36M16 6v8M32 6v8"/><path d="M17 30l5 5 9-10"/></svg>
+        <div class="rdv__text">
+          <h2 id="rdv-titre" class="rdv__title">Prendre rendez-vous en ligne <span class="rdv__sub">Carte d'identité et passeport</span></h2>
+          <p>Choisissez votre créneau en mairie en quelques clics, sans vous déplacer.</p>
+        </div>
+        <div class="rdv__actions">
+          <a class="btn" href="https://www.rdv360.com/mairie-de-trois-rivieres-97114-trois-rivieres" target="_blank" rel="noopener">Prendre rendez-vous<span class="visually-hidden"> pour une carte d'identité ou un passeport (site RDV360, nouvelle fenêtre)</span><svg class="ext" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M9 2h5v5M14 2L7 9M12 9v5H2V4h5"/></svg></a>
+          <a class="rdv__link" href="https://villetroisrivieres.fr/carte-didentite-passeport/">Voir la démarche<span class="visually-hidden"> carte d'identité et passeport</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À LA UNE ============ -->
+    <section class="une" id="a-la-une" aria-labelledby="une-titre">
+      <div class="wrap">
+        <h2 id="une-titre" class="une__title">À la une</h2>
+
+        <div class="filters" role="group" aria-labelledby="filtres-label" hidden>
+          <span id="filtres-label" class="filters__label">Thème :</span>
+          <button type="button" class="chip" data-filter="tout" aria-pressed="true">Tout</button>
+          <button type="button" class="chip" data-filter="municipal" aria-pressed="false">Vie municipale</button>
+          <button type="button" class="chip" data-filter="sante" aria-pressed="false">Santé &amp; social</button>
+          <button type="button" class="chip" data-filter="famille" aria-pressed="false">Famille &amp; jeunesse</button>
+          <button type="button" class="chip" data-filter="culture" aria-pressed="false">Culture &amp; mémoire</button>
+        </div>
+        <p class="filters__status" role="status" aria-live="polite"></p>
+
+        <ul class="cards" role="list">
+          <li class="card" data-cat="famille">
+            <img class="card__img" src="img/photos/parentalite-380.webp" srcset="img/photos/parentalite-380.webp 380w, img/photos/parentalite-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Famille &amp; jeunesse</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/%e2%9c%85-%f0%9d%90%92%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%9a%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9e-%f0%9d%90%9d%f0%9d%90%9e-%f0%9d%90%a5%f0%9d%90%9a-%f0%9d%90%8f%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%9e/">Semaine de la Parentalité à Trois-Rivières</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-11-23">23 novembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="sante">
+            <img class="card__img" src="img/photos/chlordecone-380.webp" srcset="img/photos/chlordecone-380.webp 380w, img/photos/chlordecone-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Santé &amp; social</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/%f0%9d%90%8c%f0%9d%90%a8%f0%9d%90%a7-%f0%9d%90%81%f0%9d%90%a2%f0%9d%90%a5%f0%9d%90%9a%f0%9d%90%a7-%f0%9d%90%82%f0%9d%90%a1%f0%9d%90%a5%f0%9d%90%a8%f0%9d%90%ab%f0%9d%90%9d%f0%9d%90%9e%f0%9d%90%9c/">Mon Bilan Chlordécone</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-11-12">12 novembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="culture">
+            <img class="card__img" src="img/photos/souvenir-380.webp" srcset="img/photos/souvenir-380.webp 380w, img/photos/souvenir-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Culture &amp; mémoire</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/%f0%9d%90%92%f0%9d%90%9e-%f0%9d%90%ac%f0%9d%90%a8%f0%9d%90%ae%f0%9d%90%af%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%a2%f0%9d%90%ab-%f0%9d%90%a9%f0%9d%90%a8%f0%9d%90%ae%f0%9d%90%ab-%f0%9d%90%a7%f0%9d%90%9e/">Se souvenir pour ne jamais oublier</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-11-12">12 novembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="culture">
+            <img class="card__img" src="img/photos/paix-380.webp" srcset="img/photos/paix-380.webp 380w, img/photos/paix-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Culture &amp; mémoire</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/journee-de-la-paix/">Journée de la Paix</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-11-10">10 novembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="municipal">
+            <img class="card__img" src="img/photos/bulletin-380.webp" srcset="img/photos/bulletin-380.webp 380w, img/photos/bulletin-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Vie municipale</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/bulletin-municipal-de-trois-rivieres-oct-2026-edition-speciale/">Bulletin municipal – octobre 2026, édition spéciale</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-11-01">1<sup>er</sup> novembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="culture">
+            <img class="card__img" src="img/photos/carte-380.webp" srcset="img/photos/carte-380.webp 380w, img/photos/carte-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Culture &amp; mémoire</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/%f0%9d%9f%91-%f0%9d%90%91%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%a2%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%9a-%f0%9d%90%a5%f0%9d%90%9a-%f0%9d%90%9c%f0%9d%90%9a/">« 3 Rivières à la carte » : une nouvelle expérience pour découvrir la commune</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-09-18">18 septembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="sante">
+            <img class="card__img" src="img/photos/aidants-380.webp" srcset="img/photos/aidants-380.webp 380w, img/photos/aidants-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Santé &amp; social</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/conference-debat-la-sante-des-aidants/">Conférence-débat : la santé des aidants</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-09-17">17 septembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="municipal">
+            <img class="card__img" src="img/photos/adressage-380.webp" srcset="img/photos/adressage-380.webp 380w, img/photos/adressage-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Vie municipale</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/reunion-dinformation-consacree-a-ladressage-communal/">Réunion d'information sur l'adressage communal</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-09-17">17 septembre 2026</time></p>
+            </div>
+          </li>
+          <li class="card" data-cat="famille">
+            <img class="card__img" src="img/photos/jeunesse-380.webp" srcset="img/photos/jeunesse-380.webp 380w, img/photos/jeunesse-760.webp 760w" sizes="(min-width: 64em) 380px, (min-width: 40em) 50vw, 100vw" width="380" height="268" alt="" loading="lazy" decoding="async">
+            <div class="card__body">
+              <p class="pill pill--small">Famille &amp; jeunesse</p>
+              <h3 class="card__title"><a href="https://villetroisrivieres.fr/%f0%9d%90%89%f0%9d%90%84%f0%9d%90%8d%f0%9d%90%84%f0%9d%90%92-%f0%9d%90%80%f0%9d%90%8d-%f0%9d%90%80%f0%9d%90%8a%f0%9d%90%92%f0%9d%90%98%f0%9d%90%8e%f0%9d%90%8d-%f0%9d%9f%90%f0%9d%9f%8e/"><span lang="gcf">Jénès an aksyon</span> 2026 : la jeunesse en action</a></h3>
+              <p class="card__meta">Mike Daninthe · <time datetime="2026-08-24">24 août 2026</time></p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="more">
+          <button type="button" class="btn more__btn" hidden>Voir plus d'actualités</button>
+          <a class="btn btn--outline" href="https://villetroisrivieres.fr/page/2/">Toutes les actualités</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Réintégration réalisée par Steeve Barthel (BUT MMI, Université des Antilles) – ressource R3.12. Contenus résumés à partir du site de la Ville de Trois-Rivières ; projet non affilié à la commune.</p>
+      <p>Photos libres de droits : <a href="https://unsplash.com/license">Unsplash</a> (illustrations, pas les photos des événements réels).</p>
+    </div>
+  </footer>
+</body>
+</html>
