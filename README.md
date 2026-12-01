@@ -92,20 +92,20 @@ Le logo est remplacé par un écusson en CSS avec le nom de la ville en texte. L
 
 ## Avant / après
 
-| Mesure (mobile) | Avant : villetroisrivieres.fr (PageSpeed Insights) | Après : mon composant (Lighthouse 13) |
+| Mesure (mobile, PageSpeed Insights) | Avant : villetroisrivieres.fr | Après : stxvn97114.github.io/trois-rivieres |
 |---|---|---|
-| Performance | 56 | **98** |
+| Performance | 56 | **99** |
 | Accessibilité | 85 | **100** |
 | Bonnes pratiques | 73 | **100** |
-| Premier affichage (FCP) | 9,4 s | **0,9 s** |
-| Contenu principal (LCP) | 21,0 s | **2,5 s** |
+| Premier affichage (FCP) | 9,4 s | **0,8 s** |
+| Contenu principal (LCP) | 21,0 s | **1,5 s** |
 | Poids de la page | 5,6 Mo | **681 Ko** |
 | Bloc « Prendre rendez-vous » | titre vertical, **aucun lien** | **bouton direct vers RDV360** |
 | Contraste du titre « Prendre rendez-vous » | 2,8:1 | **10:1** |
 | Contraste texte sur cyan | 3,7:1 | **5,2:1** |
 | Contraste du bouton « voir plus » | 1,55:1 | **6,4:1** |
 
-⚠️ La mesure « après » a été faite en local. Il faut la relancer sur PageSpeed Insights avec l'URL GitHub Pages pour comparer dans les mêmes conditions. Le SEO est bas parce que j'ai mis volontairement `noindex` : le projet ne doit pas concurrencer le vrai site. Le rapport complet est dans `docs/lighthouse-apres.html`.
+Les deux mesures ont été faites le 1er décembre 2026 avec PageSpeed Insights (mobile, Moto G Power, 4G lente), dans les mêmes conditions. Captures : `img/avant-pagespeed.jpg` et `img/apres-pagespeed.jpg`. Le SEO de ma version est à 63 parce que j'ai mis volontairement `noindex` : un projet d'étude ne doit pas concurrencer le vrai site sur Google.
 
 | Avant (mobile) | Après (mobile) | Après, filtre « Santé & social » |
 |---|---|---|

@@ -3,7 +3,7 @@
 **Titre** : « À la une » de la Ville de Trois-Rivières, version accessible, légère et filtrable
 **Visuel** : img/apres-desktop.jpg (ou avant/après mobile côte à côte)
 **Contexte** : j'ai réintégré l'accueil du site de ma commune (prise de rendez-vous CNI/passeport + actualités) pour qu'il soit utilisable par tous les habitants, rapide en 4G et filtrable par thème.
-**Compétences** : HTML sémantique · CSS Grid/Flexbox mobile first · JavaScript natif (filtres ARIA, gestion du focus) · accessibilité RGAA/WCAG AA · performance (5,6 Mo → 681 Ko, LCP 21 s → 2,5 s)
+**Compétences** : HTML sémantique · CSS Grid/Flexbox mobile first · JavaScript natif (filtres ARIA, gestion du focus) · accessibilité RGAA/WCAG AA · performance (5,6 Mo → 681 Ko, LCP 21 s → 1,5 s)
 **Liens** : Démo → https://stxvn97114.github.io/trois-rivieres/ · Dépôt → https://github.com/Stxvn97114/trois-rivieres
 
 > Pour LinkedIn (section Projets) : reprendre le titre, la phrase de contexte et les deux liens. Compétences : HTML5, CSS, JavaScript, Accessibilité web, Responsive design.
