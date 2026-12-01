@@ -2,7 +2,7 @@
 
 > Projet d'étude non officiel – réinterprétation pédagogique (BUT MMI, R3.12). Pas affilié à la commune.
 
-Démo en ligne : **[URL GitHub Pages à coller ici]**
+Démo en ligne : **https://stxvn97114.github.io/trois-rivieres/**
 Site d'origine : https://villetroisrivieres.fr
 
 ![Aperçu desktop](img/apres-desktop.jpg)
